@@ -1,3 +1,6 @@
+Merge reference data (e.g.  annotation data like chromosome and position) to each of the input data-sets.  
+
+
 FUNCTION | PARAMETER | DEFAULT | DESCRIPTION |			
 --- | --- | --- | --- |
 MERGE | --colInMarker |  | Column name of the input marker column.  |
@@ -24,3 +27,17 @@ MERGE | --colRefPos |  | Column name of the reference position |
 MERGE | --colRefA1 |  | Column name of the reference Allele1. |
 MERGE | --colRefA2 |  | Column name of the reference Allele2. |
 MERGE | --blnSort2Ref | FALSE |  |
+
+  
+Example: 
+`MERGE --colInMarker MarkerName`  
+		`--fileRef /test/referencefile.txt `  
+`--strMissing NA --strSep SPACE`  
+		`--colRefMarker rsID`  
+		`--strInSuffix .in`  
+		`--strRefSuffix .ref`  
+		`--blnInAll 1`  
+		`--blnRefAll 0`  
+		`--blnWriteNotInRef 0`  
+		`--blnWriteNotInIn 0`  
+		`--strTag REF`  
