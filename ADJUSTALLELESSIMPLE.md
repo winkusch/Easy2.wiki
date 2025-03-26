@@ -1,3 +1,5 @@
+Adjust allele directions according to reference allele directions.   
+
 FUNCTION | PARAMETER | DEFAULT | DESCRIPTION |			
 --- | --- | --- | --- |
 ADJUSTALLELESSIMPLE | --colInA1 |  | Column name of the input Allele1. |
