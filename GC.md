@@ -1,3 +1,6 @@
+Genomic control correction. The GC Lambda can be calculated from all SNPs or from a subset of SNPs (see –fileGcSnps); will be written to the report; and can optionally be applied to the data set (see --blnSuppressCorrection).   
+
+
 FUNCTION | PARAMETER | DEFAULT | DESCRIPTION |			
 --- | --- | --- | --- |
 GC | --colPval |  | Define P-Value column that will be used for calculating the GC lambda and for the correction. |
