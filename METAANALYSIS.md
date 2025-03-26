@@ -11,3 +11,5 @@ METAANALYSIS | --colOutN | nmeta | output column sample size |
 METAANALYSIS | --colOutP | pmeta | output column P value |
 METAANALYSIS | --acolA1s |  | "array of allele1 columns (separated by ';') |"
 METAANALYSIS | --acolA2s |  | "array of allele2 columns (separated by ';') |"
+
+
