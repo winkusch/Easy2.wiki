@@ -1,0 +1,13 @@
+FUNCTION | PARAMETER | DEFAULT | DESCRIPTION |			
+--- | --- | --- | --- |
+METAANALYSIS | --acolBETAs |  | "array of effect size columns (separated by ';') |"
+METAANALYSIS | --acolSEs |  | array of standard error columns |
+METAANALYSIS | --colOutBeta | bmeta | output column effect size |
+METAANALYSIS | --colOutSe | semeta | output column standard error |
+METAANALYSIS | --acolZSCOREs |  | array of z score columns |
+METAANALYSIS | --acolNs |  | array of sample size columns |
+METAANALYSIS | --colOutZscore | zmeta | output column z score |
+METAANALYSIS | --colOutN | nmeta | output column sample size |
+METAANALYSIS | --colOutP | pmeta | output column P value |
+METAANALYSIS | --acolA1s |  | "array of allele1 columns (separated by ';') |"
+METAANALYSIS | --acolA2s |  | "array of allele2 columns (separated by ';') |"
