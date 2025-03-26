@@ -1,3 +1,6 @@
+Create a scatterplot of columns in the GWA data-set.   
+
+
 FUNCTION | PARAMETER | DEFAULT | DESCRIPTION |			
 --- | --- | --- | --- |
 SPLOT | --rcdSPlotX |  | R-Code expression to define the x-values. |
@@ -40,3 +43,17 @@ SPLOT | --rcdCIlengthY |  |  |
 SPLOT | --strCIColour | grey | confidence interval colour |
 SPLOT | --blnAxesLines | TRUE |  |
 SPLOT | --numParLas | 0 |  |
+
+  
+Example:   
+`SPLOT	--rcdSPlotX Freq`  
+	`--rcdSPlotY -log10(Pvalue)`  
+	`--strDefaultColour black`  
+	`--numDefaultSymbol 20`  
+	`--arcdColourCrit N<110000;N<80000`  
+	`--astrColour purple;red`  
+	`--arcdSymbolCrit (Freq<=0.05|Freq>=0.95);(Freq<=0.01|Freq>=0.99)`  
+	`--anumSymbol 0;1`  
+	`--strAxes lim(0,NULL,0,NULL)`  
+	`--strTitle PoverFreq`  
+	`--arcdAdd2Plot abline(v=0.05);abline(v=0.95);abline(h=-log10(5e-8))`  
