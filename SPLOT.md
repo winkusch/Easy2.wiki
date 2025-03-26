@@ -19,7 +19,7 @@ SPLOT | --arcdCexCrit |  | array of cex values according to criteria |
 SPLOT | --anumCex | -1 | array of symbol sizes (R's cex parameter) |
 SPLOT | --arcdLwdCrit |  |  |
 SPLOT | --anumLwd | -1 | array of line width |
-SPLOT | --strAxes |  | "X-/Y-axes alignment. Define plotting thresholds for x-axis [x0,x1] and y-axis [y0,y1]. Optional. Default: lim(NULL,NULL,NULL,NULL) Please use: [equal|4quad|4quadequal|zeroequal|lim(x0,x1,y0,y1)] (i) | equal: Same x- and y-axis limits: x0=y0 and x1=y1 (ii) | 4quad:  All 4 quadrants will be drawn: x0=-x1 and y0=-y1 (iii) | 4quadequal:  All 4 quadrants will be drawn with the same x- and y-axis limits: x-axes limits == y-axes limits with lim=max(abs(x),abs(y)) (iv) | zeroequal: x0=y0=0 and x1=y1=max(x,y)(v) | lim(x0,x1,y0,y1): Define x- and y-axes limits (use NULL for default value)  |"
+SPLOT | --strAxes |  | "X-/Y-axes alignment. Define plotting thresholds for x-axis [x0,x1] and y-axis [y0,y1]. Optional. Default: lim(NULL,NULL,NULL,NULL) Please use one of: equal/4quad/4quadequal/zeroequal/lim(x0,x1,y0,y1). (i) equal: Same x- and y-axis limits: x0=y0 and x1=y1; (ii) 4quad:  All 4 quadrants will be drawn: x0=-x1 and y0=-y1; (iii) 4quadequal: All 4 quadrants will be drawn with the same x- and y-axis limits: x-axes limits == y-axes limits with lim=max(abs(x),abs(y)); (iv) zeroequal: x0=y0=0 and x1=y1=max(x,y); (v) lim(x0,x1,y0,y1): Define x- and y-axes limits (use NULL for default value)  |"
 SPLOT | --strXlab |  | Plot x axis label |
 SPLOT | --strYlab |  | Plot y axis label |
 SPLOT | --strTitle |  | Plot title |
