@@ -13,3 +13,6 @@ METAANALYSIS | --acolA1s |  | "array of allele1 columns (separated by ';') |"
 METAANALYSIS | --acolA2s |  | "array of allele2 columns (separated by ';') |"
 
 
+IMPORTANT: 	Either define (--acolBETAs AND --acolSEs) to for Option 1 
+		OR define (--acolZscores AND --acolNs)  for Option 2. 
+		The program will automatically recognize the formula to be applied.
