@@ -1,3 +1,6 @@
+Check allele frequencies and strand orientation by creating an allele frequency scatter plot of each input file versus a reference.  
+
+
 FUNCTION | PARAMETER | DEFAULT | DESCRIPTION |			
 --- | --- | --- | --- |
 AFCHECK | --colRefFreq |  | Column name of the reference allele-frequency.  |
@@ -27,3 +30,52 @@ AFCHECK | --anumParMgp | INHERITED | array of three 'mgp' parameters |
 AFCHECK | --strParBty | INHERITED | plot param 'bty' |
 AFCHECK | --blnGrid | INHERITED |  |
 AFCHECK | --strMode | INHERITED |  |
+
+Inherited parameters can be used with AFCHECK directly. 
+
+In particular, setting --fileRef at AFCHECK can be helpful if the input does not (yet) contain reference alleles and reference allele frequencies and if reference data needs to be merged from external data (this may replace an extra MERGE and ADJUSTALLELES step in the ecf-file). 
+
+If the input already contains reference alleles and reference allele frequencies there is no need to use --fileRef or any other inherited parameters. 
+
+The defined input alleles, frequency and betas will be aligned to the defined reference alleles.
+
+Example: 
+`AFCHECK	--colInMarker ChrPosID`  
+	`--colInStrand Strand`  
+	`--colInA1 Effect_allele`  
+		`--colInA2 Other_allele`  
+	`--colInFreq EAF`  
+	`--fileRef /path2reffiles/AlleleFreq_HapMap_CEU.v1.txt.gz`  
+		`--acolIn ChrPosID;A1;A2;Freq1`  
+		`--acolInClasses character;character;character;numeric`  
+		`--colRefMarker ChrPosID`  
+		`--colRefA1 A1`  
+	`--colRefA2 A2`  
+	`--colRefFreq Freq1`  
+	`--blnMetalUseStrand 1`  
+
+
+Output:   
+
+REPORT   VARIABLES | DESCRIPTIPON
+-- | --
+cor_<colRefFreq>_<colInFreq> | Pearson   Correlation between the input and the reference allele frequency after   aligning all directions to the reference.
+numOutlier | Number of   outlying SNPs that differ > numLimOutlier (0.2 by default) in terms of   allele frequency from the reference allele frequency.
+  |  
+Checked,   StrandChange, AlleleMatch, AlleleChange, n4AlleleMatch, n4AlleleChange,   AlleleMismatch, AlleleInMissing, AlleleInInvalid, StrandInInvalid, AlleleRefMissing,   AlleleRefInvalid, StrandRefInvalid | Inherited   ADJUSTALLELES variables.    Only present if   --colInA1, --colInA2, --colRefA1 and --colRefA2 are used.    Please see   ADJUSTALLELES for a more detailed description.
+  |  
+NotInRef,   NotInIn | Inherited MERGE   variables.    Only present if   --fileRef is used.    Please see   MERGE for a more detailed description.
+
+  
+
+FILE   OUTPUTS | DESCRIPTION
+-- | --
+*.AFCHECK.[png\|pdf] | Panel of allele frequency plots.
+*.outlier.txt | If --blnWriteOutlier 1, a separate file will be written to   pathOut that contains the outlying SNPs.
+  |  
+*.mismatch.txt, *. invalid.txt | Inherited ADJUSTALLELES output.    Only present if --colInA1, --colInA2, --colRefA1 and --colRefA2   are used.    Please see ADJUSTALLELES for a more detailed description.
+  |  
+*.notinref.txt, *.notinin.txt | Inherited MERGE output.    Only present if --fileRef is used.    Please see MERGE for a more detailed description.
+
+
+
