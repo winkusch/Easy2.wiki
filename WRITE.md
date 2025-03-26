@@ -1,3 +1,5 @@
+Write data set. Output will be named /pathOut/[strWritePrefix]fileInShortName[strWriteSuffix].[txt|gz]  
+
 FUNCTION | PARAMETER | DEFAULT | DESCRIPTION |			
 --- | --- | --- | --- |
 WRITE | --strMode | txt | plot mode (singleplot or subplot) |
@@ -17,3 +19,12 @@ WRITE | --colSnps | rsid |  |
 WRITE | --pathOut |  |  |
 WRITE | --blnChunkWise | FALSE | logical whether data should be written chunked |
 WRITE | --colChunk |  | column witj chunk values (used for chunking) |
+
+
+Example:   
+`WRITE	--strMode txt`  
+	`--strPrefix CLEANED.`  
+	`--strSuffix .TW`  
+	`--strSep TAB`  
+	`--strMissing .`  
+
