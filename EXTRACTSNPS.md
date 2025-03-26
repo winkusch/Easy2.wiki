@@ -1,3 +1,5 @@
+Extract set of SNPs from the input data-set and write to separate file "*.extracted" in the output folder. 
+
 FUNCTION | PARAMETER | DEFAULT | DESCRIPTION |			
 --- | --- | --- | --- |
 EXTRACTSNPS | --colInMarker |  | Column name of the input marker column.  |
