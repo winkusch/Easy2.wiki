@@ -1,3 +1,6 @@
+Clean duplicates. Number of duplicates will be written to the report into variable numDuplicates.  
+
+
 FUNCTION | PARAMETER | DEFAULT | DESCRIPTION |			
 --- | --- | --- | --- |
 CLEANDUPLICATES | --colInMarker |  | Column name of the input marker column.  |
