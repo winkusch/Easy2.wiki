@@ -15,4 +15,14 @@ METAANALYSIS | --acolA2s |  | "array of allele2 columns (separated by ';') |"
 
 IMPORTANT: 	Either define (--acolBETAs AND --acolSEs) to for Option 1 (inverse-variance weighted meta-analysis)
 		OR define (--acolZscores AND --acolNs)  for Option 2 (sample size weighted meta-analysis). 
-		The program will automatically recognize the formula to be applied.
+		The program will automatically recognize the formula to be applied.  
+
+Example:  
+`METAANALYSIS	--acolBETAs beta.YOUNGMEN;beta.OLDMEN;beta.YOUNGWOMEN;beta.OLDWOMEN`  
+	`--acolSEs se.YOUNGMEN;se.OLDMEN;se.YOUNGWOMEN;se.OLDWOMEN`  
+	`--acolA1s A1.YOUNGMEN;A1.OLDMEN;A1.YOUNGWOMEN;A1.OLDWOMEN`  
+	`--acolA2s A2.YOUNGMEN;A2.OLDMEN;A2.YOUNGWOMEN;A2.OLDWOMEN`  
+	`--colOutBeta betaOverall`  
+	`--colOutSe seOverall`  
+	`--colOutP pOverall`  
+
