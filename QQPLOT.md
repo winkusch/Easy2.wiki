@@ -1,3 +1,5 @@
+Create QQ plot.   
+
 FUNCTION | PARAMETER | DEFAULT | DESCRIPTION |			
 --- | --- | --- | --- |
 QQPLOT | --acolQQPlot |  | array of columns to be drawn in QQ plot (eg P value columns) |
@@ -38,3 +40,11 @@ QQPLOT | --colInChr |  | Column name of the input chromosome.  |
 QQPLOT | --colInPos |  | Column name of the input position column.  |
 QQPLOT | --blnAddLambdaGC | FALSE | logical whether GC lambda should be calculated and added to QQPLOT |
 QQPLOT | --anumChiSqDf | -1 | array of chi-squared columns |
+
+  
+
+Example: 
+`QQPLOT	--acolQQPlot Pmen;Pwomen`  
+	`--astrColour blue;red`  
+	`--anumSymbol 0;1`  
+`--numPvalOffset 0.05`  
