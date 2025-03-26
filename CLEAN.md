@@ -1,3 +1,5 @@
+Exclude SNPs from input. Number of exclusion will be written to the REPORT variable defined in --strCleanName.
+
 FUNCTION | PARAMETER | DEFAULT | DESCRIPTION |			
 --- | --- | --- | --- |
 CLEAN | --rcdClean |  | R-Code expression to exclude SNPs. Needs to return a Boolean array. TRUE values will be removed from the input. |
