@@ -1,5 +1,5 @@
 **Data handling**  
-* [ADDCOL](https://github.com/winkusch/Easy2/wiki/ADDCOL)
+* [ADDCOL](https://github.com/winkusch/Easy2/wiki/ADDCOL) # add columns
 * [CLEAN](https://github.com/winkusch/Easy2/wiki/CLEAN)
 * [CLEANDUPLICATES](https://github.com/winkusch/Easy2/wiki/CLEANDUPLICATES)
 * [EDITCOL](https://github.com/winkusch/Easy2/wiki/EDITCOL)
