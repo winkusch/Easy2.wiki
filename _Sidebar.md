@@ -1,7 +1,7 @@
 **Data handling**  
 * [ADDCOL](https://github.com/winkusch/Easy2/wiki/ADDCOL) # add columns
-* [CLEAN](https://github.com/winkusch/Easy2/wiki/CLEAN)
-* [CLEANDUPLICATES](https://github.com/winkusch/Easy2/wiki/CLEANDUPLICATES)
+* [CLEAN](https://github.com/winkusch/Easy2/wiki/CLEAN) # clean out variants
+* [CLEANDUPLICATES](https://github.com/winkusch/Easy2/wiki/CLEANDUPLICATES) # clean out duplicates
 * [EDITCOL](https://github.com/winkusch/Easy2/wiki/EDITCOL)
 * [FILTER](https://github.com/winkusch/Easy2/wiki/FILTER)
 * [GETCOLS](https://github.com/winkusch/Easy2/wiki/GETCOLS)
