@@ -16,7 +16,7 @@
 **Data extraction (into report or separate file)**  
 * [CALCULATE](https://github.com/winkusch/Easy2/wiki/CALCULATE) # calculate value (->report)
 * [CRITERION](https://github.com/winkusch/Easy2/wiki/CRITERION) # apply criterion (->sep. file)
-* [EXTRACTSNPS](https://github.com/winkusch/Easy2/wiki/EXTRACTSNPS)# extract variants (->sep. file)
+* [EXTRACTSNPS](https://github.com/winkusch/Easy2/wiki/EXTRACTSNPS) # extract variants (->sep. file)
 * [EVALSTAT](https://github.com/winkusch/Easy2/wiki/EVALSTAT)
 * [GETNUM](https://github.com/winkusch/Easy2/wiki/GETNUM)
 * [GETVAR](https://github.com/winkusch/Easy2/wiki/GETVAR)
