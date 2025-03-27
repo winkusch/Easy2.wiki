@@ -2,20 +2,20 @@
 * [ADDCOL](https://github.com/winkusch/Easy2/wiki/ADDCOL) # add columns
 * [CLEAN](https://github.com/winkusch/Easy2/wiki/CLEAN) # clean out variants
 * [CLEANDUPLICATES](https://github.com/winkusch/Easy2/wiki/CLEANDUPLICATES) # clean out duplicates
-* [EDITCOL](https://github.com/winkusch/Easy2/wiki/EDITCOL)
-* [FILTER](https://github.com/winkusch/Easy2/wiki/FILTER)
-* [GETCOLS](https://github.com/winkusch/Easy2/wiki/GETCOLS)
-* [MERGE](https://github.com/winkusch/Easy2/wiki/MERGE)
-* [MERGEEASYIN](https://github.com/winkusch/Easy2/wiki/MERGEEASYIN)
-* [RADDCOL](https://github.com/winkusch/Easy2/wiki/RADDCOL)
-* [REMOVECOL](https://github.com/winkusch/Easy2/wiki/REMOVECOL)
-* [RENAMECOL](https://github.com/winkusch/Easy2/wiki/RENAMECOL)
-* [SORT](https://github.com/winkusch/Easy2/wiki/SORT)
-* [STRSPLITCOL](https://github.com/winkusch/Easy2/wiki/STRSPLITCOL)  
+* [EDITCOL](https://github.com/winkusch/Easy2/wiki/EDITCOL) # edit column
+* [FILTER](https://github.com/winkusch/Easy2/wiki/FILTER) # filter variants
+* [GETCOLS](https://github.com/winkusch/Easy2/wiki/GETCOLS) # get columns
+* [MERGE](https://github.com/winkusch/Easy2/wiki/MERGE) # merge data set
+* [MERGEEASYIN](https://github.com/winkusch/Easy2/wiki/MERGEEASYIN) # merge EASINY data sets
+* [RADDCOL](https://github.com/winkusch/Easy2/wiki/RADDCOL) # add columns to report
+* [REMOVECOL](https://github.com/winkusch/Easy2/wiki/REMOVECOL) # remove column
+* [RENAMECOL](https://github.com/winkusch/Easy2/wiki/RENAMECOL) # rename column
+* [SORT](https://github.com/winkusch/Easy2/wiki/SORT) # sort data set
+* [STRSPLITCOL](https://github.com/winkusch/Easy2/wiki/STRSPLITCOL) # string split column
 
 **Data extraction**  
-* [CALCULATE](https://github.com/winkusch/Easy2/wiki/CALCULATE)
-* [CRITERION](https://github.com/winkusch/Easy2/wiki/CRITERION)
+* [CALCULATE](https://github.com/winkusch/Easy2/wiki/CALCULATE) # calculate value (written to report)
+* [CRITERION](https://github.com/winkusch/Easy2/wiki/CRITERION) # calculate value
 * [EXTRACTSNPS](https://github.com/winkusch/Easy2/wiki/EXTRACTSNPS)
 * [EVALSTAT](https://github.com/winkusch/Easy2/wiki/EVALSTAT)
 * [GETNUM](https://github.com/winkusch/Easy2/wiki/GETNUM)
