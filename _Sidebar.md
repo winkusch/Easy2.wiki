@@ -17,37 +17,32 @@
 * [CALCULATE](https://github.com/winkusch/Easy2/wiki/CALCULATE) # calculate value (->report)
 * [CRITERION](https://github.com/winkusch/Easy2/wiki/CRITERION) # apply criterion (->sep. file)
 * [EXTRACTSNPS](https://github.com/winkusch/Easy2/wiki/EXTRACTSNPS) # extract variants (->sep. file)
-* [EVALSTAT](https://github.com/winkusch/Easy2/wiki/EVALSTAT)
-* [GETNUM](https://github.com/winkusch/Easy2/wiki/GETNUM)
-* [GETVAR](https://github.com/winkusch/Easy2/wiki/GETVAR)
-* [WRITE](https://github.com/winkusch/Easy2/wiki/WRITE)
+* [EVALSTAT](https://github.com/winkusch/Easy2/wiki/EVALSTAT) # descriptives (->report)
+* [GETNUM](https://github.com/winkusch/Easy2/wiki/GETNUM) # get number (->report)
+* [GETVAR](https://github.com/winkusch/Easy2/wiki/GETVAR) # get variants (->sep.file)
+* [WRITE](https://github.com/winkusch/Easy2/wiki/WRITE) # write data set
 
 **GWAS evaluation**  
-* [ADDGENE](https://github.com/winkusch/Easy2/wiki/ADDGENE)
-* [ADJUSTALLELESSIMPLE](https://github.com/winkusch/Easy2/wiki/ADJUSTALLELESSIMPLE)
-* [ANNOTATE](https://github.com/winkusch/Easy2/wiki/ANNOTATE)
-* [CALCPDIFF](https://github.com/winkusch/Easy2/wiki/CALCPDIFF)
-* [CALCPDIFFDIFF](https://github.com/winkusch/Easy2/wiki/CALCPDIFFDIFF)
-* [CALCPHET](https://github.com/winkusch/Easy2/wiki/CALCPHET)
-* [CREATECPAID](https://github.com/winkusch/Easy2/wiki/CREATECPAID)
-* [GC](https://github.com/winkusch/Easy2/wiki/GC)
-* [HARMONIZEALLELES](https://github.com/winkusch/Easy2/wiki/HARMONIZEALLELES)
-* [INDEP](https://github.com/winkusch/Easy2/wiki/INDEP)
-* [JOINTTEST](https://github.com/winkusch/Easy2/wiki/JOINTTEST)
-* [LIFTOVER](https://github.com/winkusch/Easy2/wiki/LIFTOVER)
-* [METAANALYSIS](https://github.com/winkusch/Easy2/wiki/METAANALYSIS)
-* [PCA2STEP](https://github.com/winkusch/Easy2/wiki/PCA2STEP)
+* [ADDGENE](https://github.com/winkusch/Easy2/wiki/ADDGENE) # add nearest gene
+* [ADJUSTALLELESSIMPLE](https://github.com/winkusch/Easy2/wiki/ADJUSTALLELESSIMPLE) # adjust alleles
+* [ANNOTATE](https://github.com/winkusch/Easy2/wiki/ANNOTATE) # annotate data
+* [CALCPDIFF](https://github.com/winkusch/Easy2/wiki/CALCPDIFF) # difference test
+* [CALCPDIFFDIFF](https://github.com/winkusch/Easy2/wiki/CALCPDIFFDIFF) # diff-diff test
+* [CALCPHET](https://github.com/winkusch/Easy2/wiki/CALCPHET) # heterogeneity test
+* [CREATECPAID](https://github.com/winkusch/Easy2/wiki/CREATECPAID) # create 'cpaid'
+* [GC](https://github.com/winkusch/Easy2/wiki/GC) # genomic control
+* [INDEP](https://github.com/winkusch/Easy2/wiki/INDEP) # clumping (distance, LD)
+* [JOINTTEST](https://github.com/winkusch/Easy2/wiki/JOINTTEST) # joint test
+* [LIFTOVER](https://github.com/winkusch/Easy2/wiki/LIFTOVER) # liftover genome build
+* [METAANALYSIS](https://github.com/winkusch/Easy2/wiki/METAANALYSIS) # meta analysis
+* [PCA2STEP](https://github.com/winkusch/Easy2/wiki/PCA2STEP) # 2-step interaction test 
 
 **Plotting functions**  
-* [AFCHECK](https://github.com/winkusch/Easy2/wiki/AFCHECK)
-* [BRPLOT](https://github.com/winkusch/Easy2/wiki/BRPLOT)
-* [MHPLOT](https://github.com/winkusch/Easy2/wiki/MHPLOT)
-* [MIAMIPLOT](https://github.com/winkusch/Easy2/wiki/MIAMIPLOT)
-* [PZPLOT](https://github.com/winkusch/Easy2/wiki/PZPLOT)
-* [QQPLOT](https://github.com/winkusch/Easy2/wiki/QQPLOT)
-* [RPLOT](https://github.com/winkusch/Easy2/wiki/RPLOT)
-* [SPLOT](https://github.com/winkusch/Easy2/wiki/SPLOT)
-
-
-
-
+* [AFCHECK](https://github.com/winkusch/Easy2/wiki/AFCHECK) # allele freq. plots
+* [BRPLOT](https://github.com/winkusch/Easy2/wiki/BRPLOT) # report barplots
+* [MHPLOT](https://github.com/winkusch/Easy2/wiki/MHPLOT) # manhattan plot
+* [MIAMIPLOT](https://github.com/winkusch/Easy2/wiki/MIAMIPLOT) # miami plot
+* [PZPLOT](https://github.com/winkusch/Easy2/wiki/PZPLOT) # P-Z plot
+* [QQPLOT](https://github.com/winkusch/Easy2/wiki/QQPLOT) # QQ plot
+* [RPLOT](https://github.com/winkusch/Easy2/wiki/RPLOT) # report scatter plot
+* [SPLOT](https://github.com/winkusch/Easy2/wiki/SPLOT) # scatter plot
