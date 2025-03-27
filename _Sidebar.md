@@ -14,8 +14,8 @@
 * [STRSPLITCOL](https://github.com/winkusch/Easy2/wiki/STRSPLITCOL) # string split column
 
 **Data extraction**  
-* [CALCULATE](https://github.com/winkusch/Easy2/wiki/CALCULATE) # calculate value (written to report)
-* [CRITERION](https://github.com/winkusch/Easy2/wiki/CRITERION) # calculate value
+* [CALCULATE](https://github.com/winkusch/Easy2/wiki/CALCULATE) # calculate value (into report)
+* [CRITERION](https://github.com/winkusch/Easy2/wiki/CRITERION) # apply criterion (into separate file)
 * [EXTRACTSNPS](https://github.com/winkusch/Easy2/wiki/EXTRACTSNPS)
 * [EVALSTAT](https://github.com/winkusch/Easy2/wiki/EVALSTAT)
 * [GETNUM](https://github.com/winkusch/Easy2/wiki/GETNUM)
