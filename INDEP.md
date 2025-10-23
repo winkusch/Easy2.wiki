@@ -21,6 +21,7 @@ INDEP | --blnParal | FALSE | logical whether clumping process should be parallel
 INDEP | --pathLibLoc |  |  |
 INDEP | --blnClumpInSignal | TRUE |  |
 INDEP | --blnAddIndepInfo | FALSE | logical whether indep columns should be added to larger data set (helpful if filtering in later functions should be done on INDEP results)|
+INDEP | --blnRetainRegionLead | FALSE | logical whether region lead should be retained in locusLeads when no variant of a region is available in the LD reference panel|
 INDEP | --colInMarker |  | Column name of the input marker column.  |
 INDEP | --strTag | character | Tag for the function step that will be added to related variables in the REPORT and to related output to ensure unique and easily recognizable file names and REPORT variable names. |
 
